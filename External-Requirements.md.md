@@ -55,7 +55,7 @@ The procuring authority reserves the right to approve or reject the use of any t
 
 For all open-source components, the supplier shall ensure full compliance with their respective licenses, including any obligations related to attribution, source code disclosure, or derivative works. The supplier shall provide a complete list of all open-source licenses and ensure that the system"s deployment and operation do not violate any open-source licensing terms.
 
-#### NFR-EXT-05: Open-Source Software Compliance Reporting Patent and Copyright
+#### NFR-EXT-06: Open-Source Software Compliance Reporting Patent and Copyright
 
 Notification of Infringement:
 The supplier shall promptly notify the procuring authority in writing of any actual or alleged infringement of patents, copyrights, trademarks, or other intellectual property rights related to the system or its components. This notification shall include all relevant details of the alleged infringement, including the nature of the claim, the parties involved, and any actions taken or proposed by the supplier.
@@ -65,11 +65,11 @@ The supplier shall indemnify, defend, and hold harmless the procuring authority 
 
 
 
-#### NFR-EXT-06: Service Level Agreements (SLAs)
+#### NFR-EXT-07: Service Level Agreements (SLAs)
 
 Detailed Service Level Agreements (SLAs) will be agreed upon, specifying key performance indicators (KPIs) such as uptime, response times, resolution times, and availability of support personnel/channels. These SLAs will be legally binding and include provisions for penalties in case of non-compliance.
 
-#### NFR-EXT-07: Future Compatibility
+#### NFR-EXT-08: Future Compatibility
 
 The system shall be designed to be compatible with future versions of operating systems, browsers, and other relevant technologies, ensuring long-term usability and reducing the need for costly re-development. Bidders should describe their strategy for future compatibility.
 
