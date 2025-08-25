@@ -1,4 +1,3 @@
-for below markdown, add coulour highlight to numbers:
 ## 2. Requirements
 
 ### 2.1. Product Requirements
