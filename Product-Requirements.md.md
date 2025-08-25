@@ -15,7 +15,7 @@ The system shall exhibit exceptional resilience and performance, ensuring contin
 *   **Performance under Normal Load:** The system shall support [10,000] concurrent users with an average response time of less than [1.5] seconds for [95]% of critical transactions (e.g., user login, data retrieval, transaction submission) and less than 3 seconds for all other transactions.
 *   **Performance under Peak Load:** Under peak load conditions (defined as [15,000] concurrent users), the system shall maintain an average response time of less than [3] seconds for [95]% of critical transactions and less than [5] seconds for all other transactions.
 *   **Scalability:** The system shall demonstrate linear scalability, whereby a doubling of hardware resources yields at least a [60]% increase in transaction throughput.
-*   **Caching:** Implement a multi-level caching strategy (client-side, application-level, database query, CDN) shall be implemented to optimize performance and reduce database load, achieving a cache hit ratio of no less than [90]% for frequently accessed data, with robust and configurable invalidation policies to ensure data freshness.
+*   **Caching:** Implement a multi-level caching strategy (client-side, application-level, database query, CDN) shall be implemented to optimize performance and reduce database load. Define clear cache invalidation policies achieving a cache hit ratio of no less than [80]% for frequently accessed data, with robust and configurable invalidation policies to ensure data freshness.
 
 #### NFR-PROD-002: Comprehensive System Security
 
