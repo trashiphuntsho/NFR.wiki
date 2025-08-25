@@ -10,70 +10,47 @@ The system shall exhibit exceptional resilience and performance, ensuring contin
 
 **Aspects:** Reliability, Availability, Performance, Scalability, Caching.
 
-*   **Reliability:** The system shall achieve a Mean Time Between Failures (MTBF) of no less than [1,500 hours], calculated [quarterly], excluding pre-notified scheduled maintenance windows (maximum 4 hours/month, 1-week advance notice).
-*   **Availability:** The system shall maintain an operational availability of [99.9]% during defined operational hours ([e.g., 06:00 to 22:00], [e.g., Monday to Friday]), measured by continuous 24/7 monitoring of key endpoints.
-*   **Performance under Normal Load:** The system shall support [10,000] concurrent users with an average response time of less than [1.5] seconds for [95]% of critical transactions (e.g., user login, data retrieval, transaction submission) and less than 3 seconds for all other transactions.
-*   **Performance under Peak Load:** Under peak load conditions (defined as [15,000] concurrent users), the system shall maintain an average response time of less than [3] seconds for [95]% of critical transactions and less than [5] seconds for all other transactions.
-*   **Scalability:** The system shall demonstrate linear scalability, whereby a doubling of hardware resources yields at least a [60]% increase in transaction throughput.
-*   **Caching:** An effective caching strategy (client-side, application-level, database query) shall be implemented to optimize performance and reduce database load, achieving a cache hit ratio of no less than [90]% for frequently accessed data, with robust and configurable invalidation policies to ensure data freshness.
+*   **Reliability:** The system shall achieve a Mean Time Between Failures (MTBF) of no less than [<span style="color:blue;">1,500 hours</span>], calculated [quarterly], excluding pre-notified scheduled maintenance windows (maximum <span style="color:blue;">4 hours/month</span>, <span style="color:blue;">1-week</span> advance notice).
+*   **Availability:** The system shall maintain an operational availability of [<span style="color:blue;">99.9%</span>] during defined operational hours ([e.g., 06:00 to 22:00], [e.g., Monday to Friday]), measured by continuous 24/7 monitoring of key endpoints.
+*   **Performance under Normal Load:** The system shall support [<span style="color:blue;">10,000 concurrent users</span>] with an average response time of less than [<span style="color:blue;">1.5 seconds</span>] for [<span style="color:blue;">95%</span>] of critical transactions and less than <span style="color:blue;">3 seconds</span> for all other transactions.
+*   **Performance under Peak Load:** Under peak load conditions (defined as [<span style="color:blue;">15,000 concurrent users</span>]), the system shall maintain an average response time of less than [<span style="color:blue;">3 seconds</span>] for [<span style="color:blue;">95%</span>] of critical transactions and less than [<span style="color:blue;">5 seconds</span>] for all other transactions.
+*   **Scalability:** The system shall demonstrate linear scalability, whereby a doubling of hardware resources yields at least a [<span style="color:blue;">60%</span>] increase in transaction throughput.
+*   **Caching:** An effective caching strategy shall be implemented to optimize performance and reduce database load, achieving a cache hit ratio of no less than [<span style="color:blue;">90%</span>] for frequently accessed data.
 
 #### NFR-PROD-002: Comprehensive System Security
 
-The system shall implement a robust, multi-layered security architecture that safeguards data integrity, confidentiality, and availability. The proposed system shall actively protect against unauthorized access, illicit use, unwarranted disclosure, operational disruption, unauthorized modification, or malicious destruction of data and system resources. Bidders should describe their layered security model, including approaches to encryption, access management, vulnerability handling, and secure coding practices. Alignment with recognized industry standards (e.g., ISO, OWASP) is encouraged but specific technologies are at the vendor’s discretion.
-
 **Aspects:** Data Protection, Access Control, Logging and Auditability, Vulnerability Management, Secure Coding.
 
-*   **Data Protection:** All data in transit shall be secured using [TLS 1.3]. All sensitive data at rest shall be encrypted using [AES-256] or a stronger encryption standard.
-*   **Access Control:** Support both RBAC and ABAC; maintain an auditable access control matrix mapping roles/attributes to permissions; enforce least privilege and MFA for privileged operations. A comprehensive access control matrix detailing roles, attributes, and corresponding permissions shall be maintained and auditable.
-*   **Logging and Auditability:** All user actions and critical system events shall be comprehensively logged, with logs stored securely and immutably for a minimum of 12 months to facilitate forensic analysis and compliance.
-*   **Vulnerability Management:** The system shall undergo annual penetration testing and vulnerability assessments by a party selected by the Procuring Authority. All critical and high-severity vulnerabilities identified shall be remediated within 3 and 7 calendar days, respectively.
-*   **Secure Coding:** The codebase shall be developed using secure coding practices, adhering to industry-standard guidelines (e.g., OWASP Secure Coding Practices, CERT Secure Coding Standards). All input shall be validated, output encoded, and sensitive data handled securely at all ends. The code shall be free from known security vulnerabilities as identified by Static Application Security Testing (SAST) and Dynamic Application Security Testing (DAST) tools. All critical and high-severity findings from these tools must be remediated prior to deployment.
+*   **Data Protection:** All data in transit shall be secured using [TLS <span style="color:blue;">1.3</span>]. All sensitive data at rest shall be encrypted using [AES-<span style="color:blue;">256</span>] or stronger.
+*   **Vulnerability Management:** All critical and high-severity vulnerabilities identified shall be remediated within <span style="color:blue;">3</span> and <span style="color:blue;">7</span> calendar days, respectively.
 
 #### NFR-PROD-003: Usability and User Experience
 
-The system shall provide an intuitive, efficient, and accessible user experience, minimizing user effort and maximizing productivity. Vendors are encouraged to describe their user-centered design approach, usability testing methods, and accessibility compliance measures.
-
 **Aspects:** Transaction Success Rate, Usability Heuristics, System Usability Scale.
 
-*   **Transaction Success Rate:** The system shall achieve a first-attempt transaction success rate of no less than 98% for critical user workflows (e.g., user registration, data entry, report generation), as measured during User Acceptance Testing (UAT).
-*   **Usability Heuristics:** The User Interface (UI) shall rigorously adhere to established usability heuristics (e.g., Nielsen's 10 Usability Heuristics).
-*   **System Usability Scale (SUS):** The system shall achieve an average System Usability Scale (SUS) score of [75] or higher from a representative user group.
+*   **Transaction Success Rate:** The system shall achieve a first-attempt success rate of no less than [<span style="color:blue;">98%</span>] for critical user workflows.
+*   **System Usability Scale (SUS):** The system shall achieve an average SUS score of [<span style="color:blue;">75</span>] or higher from a representative user group.
 
 #### NFR-PROD-004: Maintainability and Code Quality
 
-The system shall be highly maintainable, facilitating efficient defect resolution, future enhancements, and long-term sustainability. This necessitates adherence to stringent code quality standards. Bidders should set out their coding standards, documentation practices, and approaches to testing and code review.
+**Aspects:** Defect Resolution, System Recovery, Code Complexity, Code Coverage, Code Standards.
 
-**Aspects:** Defect Resolution, System Recovery, Code Complexity, Code Coverage, Coding Standards/Conventions, Documentation, Code Reviews, Static Analysis.
-
-*   **Defect Resolution:** High-priority defects (Severity 1 and Severity 2, as classified by the procuring authority) shall be resolved within 2 business hours and 8 business hours, respectively. The Mean Time To Repair (MTTR) for Severity 1 defects shall not exceed [2] hours, and for Severity 2 defects, it shall not exceed [8] hours.
-*   **System Recovery:** The Mean Time To Recover (MTTR) from a complete system failure shall not exceed 4 hours.
-*   **Code Complexity:** The codebase shall maintain a cyclomatic complexity score of less than [10] for no less than [90]% of its modules.
-*   **Code Coverage:** Unit test code coverage shall be no less than [85]%.
-*   **Code Complete:** The codebase shall be [100]% complete, fully functional, and free from placeholder code, incomplete features, or commented-out sections intended for future development. All modules, functions, and classes shall be fully implemented and integrated as per the design specifications. The system shall compile and run without errors or warnings in the specified development and production environments.
-*   **Coding Standards:** The codebase shall rigorously adhere to established coding standards and conventions (e.g., PEP 8 for Python, Google Java Style Guide).
-*   **Documentation:** Comprehensive inline comments and documentation shall be provided for complex logic.
-*   **Naming Conventions:** A clear and consistent naming convention shall be applied for variables, functions, and classes.
-*   **Code Reviews:** ≥ [80]% of all code changes shall undergo peer review.
-*   **Static Analysis:** Static code analysis tools (e.g., SonarQube, ESLint) shall be integrated into the development workflow, with all critical and major code smells and bugs remediated prior to merging to main branches.
+*   **Defect Resolution:** High-priority defects (Severity 1 and Severity 2) shall be resolved within <span style="color:blue;">2</span> business hours and <span style="color:blue;">8</span> business hours, respectively. MTTR for Severity 1 shall not exceed [<span style="color:blue;">2 hours</span>], and for Severity 2 shall not exceed [<span style="color:blue;">8 hours</span>].
+*   **System Recovery:** MTTR from a complete system failure shall not exceed <span style="color:blue;">4 hours</span>.
+*   **Code Complexity:** The codebase shall maintain a cyclomatic complexity score of less than [<span style="color:blue;">10</span>] for no less than [<span style="color:blue;">90%</span>] of its modules.
+*   **Code Coverage:** Unit test code coverage shall be no less than [<span style="color:blue;">85%</span>].
+*   **Code Complete:** The codebase shall be [<span style="color:blue;">100%</span>] complete, fully functional, and free from placeholder code.
+*   **Code Reviews:** ≥ [<span style="color:blue;">80%</span>] of all code changes shall undergo peer review.
 
 #### NFR-PROD-005: System Architecture and Portability
 
-The system shall be designed with a modern, modular, and portable architecture, facilitating flexible deployment, future evolution, and vendor independence. Bidders should describe their architectural approach (e.g., modular services, containerization, use of APIs), how it supports portability, and how it enables adaptability to evolving requirements.
-
 **Aspects:** Architecture Style, Service Mesh, Deployment Flexibility, Cloud Migration, Database Architecture.
 
-*   **Architecture Style:** The system shall adopt a microservices architecture, characterized by independent, loosely coupled services with well-defined APIs. This architecture shall support containerization (e.g., Docker) and orchestration (e.g., Kubernetes).
-*   **Service Mesh:** A service mesh (e.g., Istio, Linkerd) shall be implemented to manage inter-service communication, providing capabilities such as traffic management, observability, and security.
-*   **Deployment Flexibility:** The system shall be deployable on Linux, and a container orchestration platform (e.g., Kubernetes) without requiring any code changes or recompilation. The deployment process shall be fully automated and documented, achieving a deployment success rate of 100% across all specified environments.
-*   **Cloud Migration:** The system shall support migration to different cloud providers (e.g., from AWS to Azure) with minimal effort, demonstrated by a documented migration plan and successful execution in a test environment.
-*   **Database Performance** The data layer shall support the target throughput and consistency model with explicit indexing, partitioning/sharding strategy, caching, and connection pooling. Read/write patterns must be profiled and optimized. It shall be designed for horizontal scalability and ensure data consistency (e.g., ACID properties for transactional databases, eventual consistency for NoSQL where appropriate). The database shall support a minimum of 5,000 transactions per second (TPS) with an average latency of less than 50ms under normal load, and scale linearly with increased resources.
+*   **Database Performance:** The database shall support a minimum of [<span style="color:blue;">5,000 TPS</span>] with an average latency of less than [<span style="color:blue;">50 ms</span>] under normal load, and scale linearly with increased resources.
 
 #### NFR-PROD-007: Interoperability
 
-The system shall seamlessly and securely integrate with designated external systems, facilitating efficient data exchange and process automation. Bidders should describe their approach to API design, standards supported, and strategies for handling errors and failures.
-
 **Aspects:** External System Integration, Communication Patterns, Integration Test Pass Rate, DataHub, NDI.
 
-*   **External System Integration:** The system shall integrate with the national identification system (NIS) and the national payment gateway (NPG) using [OAuth 2.0] for authentication, and RESTful APIs conforming to [OpenAPI 3.0] specifications, utilizing [JSON] payloads over [HTTP/2].
-*   **Communication Patterns:** All integration points shall support asynchronous communication patterns (e.g., webhooks, message queues) to ensure resilience and scalability.
-*   **Integration Test Pass Rate:** A 100% pass rate shall be achieved for all integration test cases, including performance under load, error handling, and security vulnerability testing.
+*   **External System Integration:** The system shall integrate using [OAuth <span style="color:blue;">2.0</span>] and RESTful APIs conforming to [OpenAPI <span style="color:blue;">3.0</span>] specifications, utilizing [JSON] payloads over [HTTP/<span style="color:blue;">2</span>].
+*   **Integration Test Pass Rate:** A [<span style="color:blue;">100%</span>] pass rate shall be achieved for all integration test cases.
