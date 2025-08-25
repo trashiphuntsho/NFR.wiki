@@ -45,8 +45,6 @@ The system shall provide an intuitive, efficient, and accessible user experience
 *   **Transaction Success Rate:** The system shall achieve a first-attempt transaction success rate of no less than 98% for critical user workflows (e.g., user registration, data entry, report generation), as measured during User Acceptance Testing (UAT).
 *   **Usability Heuristics:** The User Interface (UI) shall rigorously adhere to established usability heuristics (e.g., Nielsen's 10 Usability Heuristics).
 *   **System Usability Scale (SUS):** The system shall achieve an average System Usability Scale (SUS) score of [75] or higher from a representative user group.
-
-*   **UI/UX Design:** Provide consistent interfaces, intuitive workflows, and immediate feedback for user actions.
 *   **Accessibility:** Ensure compliance with WCAG guidelines, including keyboard shortcuts, alt-text, and voice support.
 *   **Responsive Design:** Develop layouts that adapt seamlessly across devices and orientations.
 *   **User Feedback Loops:** Gather insights through usability testing, surveys, and A/B testing to refine the experience.
