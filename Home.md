@@ -12,4 +12,8 @@ The following Non-Functional Requirements (NFRs) define the expected quality att
 - [Glossary](Glossary.md)
 - [Contributions & Change Log](Contributions-and-Change-Log.md)
 
-> This document is FREE TO USE AND OPEN FOR CONTRIBUTION. Still working on this document. Inspiration and reference coming soon.
+> This document is FREE TO USE AND OPEN FOR CONTRIBUTION. Still working on this document. 
+
+Inspiration and reference -> ## References
+- Adams, K. M. (2015). *Non-functional Requirements in Systems Analysis and Design*. Palgrave Macmillan.  
+- Witte, F. (2012). *Metrics for Test Reporting*. dpunkt.verlag.
