@@ -20,9 +20,8 @@ The system shall exhibit exceptional resilience and performance, ensuring contin
 *   **Scalability:** The system shall demonstrate linear scalability, whereby a doubling of hardware resources yields at least a [60]% increase in transaction throughput.Architect the system to work across multiple nodes, ensuring no single point of failure. Break down large monoliths into independent services, allowing individual services to scale based on demand. Split large databases into smaller partitions, distributing them across servers for better scalability. Ensure components are loosely coupled to prevent cascading failures and enable independent scaling.
 *   **Database** The data layer shall support the target throughput and consistency model with explicit indexing, de/normalization, partitioning/sharding strategy, caching, and connection pooling. Read/write patterns must be profiled and optimized. It shall be designed for horizontal scalability and ensure data consistency (e.g., ACID properties for transactional databases, eventual consistency for NoSQL where appropriate). The database shall support a minimum of 5,000 transactions per second (TPS) with an average latency of less than 50ms under normal load, and scale linearly with increased resources.
 *   **Caching:** Implement a multi-level caching strategy (client-side, application-level, database query, CDN) shall be implemented to optimize performance and reduce database load. Define clear cache invalidation policies achieving a cache hit ratio of no less than [80]% for frequently accessed data, with robust and configurable invalidation policies to ensure data freshness.
-
+*  **Unreliable network connectivity:** To ensure resilience in environments with intermittent or unreliable network connectivity, application components should be architected with occasionally-connected capabilities.
 *   **Asynchronous Processing:** Offload tasks like sending emails or generating reports to background workers, preventing user-facing delays.
-
 *  **Network Optimization:** Minimize hops, compress payloads, and use efficient protocols (HTTP/2, gRPC).
 
 
