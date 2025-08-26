@@ -90,5 +90,9 @@ The system shall seamlessly and securely integrate with designated external syst
 **Aspects:** External System Integration, Communication Patterns, Integration Test Pass Rate, DataHub, NDI.
 
 *   **External System Integration:** The system shall integrate with the national identification system (NIS) and the national payment gateway (NPG) using [OAuth 2.0] for authentication, and RESTful APIs conforming to [OpenAPI 3.0] specifications, utilizing [JSON] payloads over [HTTP/2].
+*  **Adoption of Domain Best Practices:** Suppliers shall leverage established best practice standards relevant to the domain (e.g., HL7 for healthcare, NIEM for government data exchange) rather than introducing proprietary protocols. This ensures compatibility with existing systems, reduces integration complexity, and aligns with public sector interoperability mandates.
+*  **Semantic Publication of Data:** The semantics of all data produced and consumed by the system must be documented and published. This includes data definitions, relationships, constraints, and intended usage. Semantic clarity ensures that consuming systems interpret data correctly, supports data governance, and enables automated validation and transformation across the enterprise.
+*   **Interface Definition and Publication:** All interfaces must be clearly defined and published, including supported operations, data types, formats, and protocols.
+
 *   **Communication Patterns:** All integration points shall support asynchronous communication patterns (e.g., webhooks, message queues) to ensure resilience and scalability.
 *   **Integration Test Pass Rate:** A 100% pass rate shall be achieved for all integration test cases, including performance under load, error handling, and security vulnerability testing.
