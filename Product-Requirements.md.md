@@ -68,7 +68,9 @@ The system shall be highly maintainable, facilitating efficient defect resolutio
 *   **Naming Conventions:** A clear and consistent naming convention shall be applied for variables, functions, and classes.
 *   **Code Reviews:** ≥ [80]% of all code changes shall undergo peer review.
 *   **Static Analysis:** Static code analysis tools (e.g., SonarQube, ESLint) shall be integrated into the development workflow, with all critical and major code smells and bugs remediated prior to merging to main branches.
-*  **monitoring and diagnostics:** The application should provide clear, structured data about errors and system changes to help monitor health and fix issues quickly. It must include health check endpoints, performance metrics, and detailed logs that show how the system is behaving. Tracing should be built in to follow requests across services to m
+*   **Monitoring, and diagnostics:** The application should provide clear, structured data about errors and system changes to help monitor health and fix issues quickly. It must include health check endpoints, performance metrics, and detailed logs that show how the system is behaving. Tracing should be built in to follow requests across services to maintain the system, spot problems early, and keep everything running smoothly over time.
+*   *Documentation Artifacts:** detailed documentation, including architecture diagrams, interface definitions, class and sequence diagrams, and coding guidelines to provide clarity for developers, suppliers, and auditors for consistent understanding and traceability. All documentation must be version-controlled and accessible to stakeholders, ensuring traceability and alignment with enterprise standards.
+
 
 #### NFR-PROD-005: System Architecture and Portability
 
