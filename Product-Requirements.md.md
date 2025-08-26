@@ -59,6 +59,7 @@ The system shall be highly maintainable, facilitating efficient defect resolutio
 
 *   **Defect Resolution:** High-priority defects (Severity 1 and Severity 2, as classified by the procuring authority) shall be resolved within 2 business hours and 8 business hours, respectively. The Mean Time To Repair (MTTR) for Severity 1 defects shall not exceed [2] hours, and for Severity 2 defects, it shall not exceed [8] hours.
 *   **System Recovery:** The Mean Time To Recover (MTTR) from a complete system failure shall not exceed 4 hours.
+*   **Layered Application Design:** The application is logically partitioned into distinct tiers enabling modularity and ease of maintenance. Changes in one tier, such as UI updates in the presentation layer or logic updates, do not cascade into other tiers, preserving system stability and reducing regression risk.
 *   **Code Complexity:** The codebase shall maintain a cyclomatic complexity score of less than [10] for no less than [90]% of its modules.
 *   **Code Coverage:** Unit test code coverage shall be no less than [85]%.
 *   **Code Complete:** The codebase shall be [100]% complete, fully functional, and free from placeholder code, incomplete features, or commented-out sections intended for future development. All modules, functions, and classes shall be fully implemented and integrated as per the design specifications. The system shall compile and run without errors or warnings in the specified development and production environments.
@@ -67,6 +68,7 @@ The system shall be highly maintainable, facilitating efficient defect resolutio
 *   **Naming Conventions:** A clear and consistent naming convention shall be applied for variables, functions, and classes.
 *   **Code Reviews:** ≥ [80]% of all code changes shall undergo peer review.
 *   **Static Analysis:** Static code analysis tools (e.g., SonarQube, ESLint) shall be integrated into the development workflow, with all critical and major code smells and bugs remediated prior to merging to main branches.
+*  **monitoring and diagnostics:** The application should provide clear, structured data about errors and system changes to help monitor health and fix issues quickly. It must include health check endpoints, performance metrics, and detailed logs that show how the system is behaving. Tracing should be built in to follow requests across services to m
 
 #### NFR-PROD-005: System Architecture and Portability
 
